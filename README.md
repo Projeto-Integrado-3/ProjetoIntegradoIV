@@ -7,7 +7,6 @@
 [![Prisma](https://img.shields.io/badge/Prisma-ORM-blue)](https://www.prisma.io/)
 [![Express](https://img.shields.io/badge/Express.js-Backend-lightgrey)](https://expressjs.com/)
 [![Swagger](https://img.shields.io/badge/Swagger-API%20Docs-yellowgreen)](https://swagger.io/)
-[![Docker](https://img.shields.io/badge/Docker-Containerization-blue)](https://www.docker.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue)](https://www.postgresql.org/)
 
 [//]: # (Sumário)
@@ -266,6 +265,26 @@ A documentação completa da API, incluindo todos os endpoints, parâmetros e sc
 
 Acesse este link em seu navegador enquanto o servidor estiver em execução para explorar e interagir com a API.
 
+#### Configuração rápida do ambiente (.env e migrações)
+
+Antes de iniciar o servidor, prepare o ambiente com estes passos:
+
+```bash
+# No diretório do backend
+cd backend
+
+# Copiar variáveis de ambiente de exemplo
+cp .env.example .env
+
+# Edite o arquivo .env e ajuste a DATABASE_URL para o seu PostgreSQL
+
+# Aplicar as migrações do Prisma (gera o client automaticamente)
+npx prisma migrate dev
+
+# Iniciar o servidor
+npm run dev
+```
+
 #### Testando a API
 Você pode usar ferramentas como Postman, Insomnia ou `curl` para testar os endpoints.
 
@@ -470,7 +489,7 @@ curl http://localhost:3000/pacientes/list
 curl -X DELETE http://localhost:3000/pacientes/cmfvtznb90000o3xomc86takh
 ```
 **Resposta:**
-Status 204 (No Content)
+Status 200 (OK)
 ---
 
 ## Possíveis usos da nossa API
