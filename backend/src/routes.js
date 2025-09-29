@@ -1,5 +1,5 @@
 import { Router } from "express";
-import CreatePacienteController from './controllers/paciente/CreatePacientCOntroller.js';
+import CreatePacienteController from './controllers/paciente/CreatePacientController.js';
 import ListPacientController from "./controllers/paciente/ListPacientController.js";
 import GetPacientByIdController from "./controllers/paciente/GetPacientByIdController.js";
 import UpdatePacienteController from "./controllers/paciente/UpdatePacienteController.js";
